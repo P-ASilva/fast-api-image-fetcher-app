@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Lista de Imagens</title></head>
+<body>
+<h2>Imagens Salvas</h2>
+<ul>
+{% for img in images %}
+  <li>
+    <a href="/show/{{ img.id }}">Imagem #{{ img.id }}</a> - {{ img.tags }}
+  </li>
+{% endfor %}
+</ul>
+<a href="/">Voltar</a>
+</body>
+</html>
